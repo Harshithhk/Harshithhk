@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Harshith D Kelkar
 
-**Software Engineer | Cloud Architect | DevSecOps Specialist | AI Systems Builder**
+**Software Engineer | AI Systems Builder**
 
 Passionate about building scalable, secure cloud-native systems with a focus on distributed systems and enterprise architecture.
 
